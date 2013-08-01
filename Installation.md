@@ -1,4 +1,4 @@
-Since JRobocom is a programming game, you will need first of all a way to compile Java code, your program. The most common way is to use an IDE such as [eclipse](http://www.eclipse.org/), [netbeans](https://netbeans.org/), etc. How to setup a suitable environment is out of the scope of this guide so I will just assume that it's been done, but a guide [like this](http://www3.ntu.edu.sg/home/ehchua/programming/howto/NetBeans_HowTo.html) might be a good start.
+Since JRobocom is a programming game, you will need first of all a way to compile Java code, your robot's program. The most common way is to use an IDE such as [eclipse](http://www.eclipse.org/), [netbeans](https://netbeans.org/), etc. How to setup a suitable environment is out of the scope of this guide so I will just assume that it's been done, but a guide [like this](http://www3.ntu.edu.sg/home/ehchua/programming/howto/NetBeans_HowTo.html) might be a good start.
 
 ## 1. Create a new Java project for your robot
 The robot's code structure is explained in detailed here.  
