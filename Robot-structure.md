@@ -23,13 +23,26 @@ Keep in mind that the bigger the bank, the longer it will take to transfer
 For a sample Bank check [this Java class](https://github.com/theHilikus/JRoboCom/blob/master/jrobocom-samples/simple/bank-jumper/src/main/java/com/github/thehilikus/jrobocom_samples/bank_jumper/JumpBank.java)
 
 ## Configuration file
-The configuration file is a Java property file named `player.properties` that should be in the root of your robot's jar or in the root of your _bin_ folder if running unpackaged.
+The configuration file is a Java property file named `player.properties` that should be in the root of your robot's jar or in the root of your _bin_ folder if running unpackaged. If using maven, putting it under `src/main/resources/` is the simplest.  
 The file contains three properties; one mandatory and two optional
 ### Mandatory Property
 #### Banks
-A comma-separated list of fully qualified names of the Banks available in the alpha robot. Note the order they are given in this list is the order they will be in the robot's memory (0-based)
+A comma-separated list of fully qualified names of the Banks available in the alpha robot. Since all the descendent robots can receive banks only from their parent or peers, that means the alpha robot needs to have all the banks to be used across the game accessible in memory
+Note the order they are given in this list is significant; it is the order they will be in the robot's memory (0-based)
 ##### Example
 This is the _Banks_ property for a robot with 3 banks where the 3 banks happen to be the same
 
     Banks = com.github.thehilikus.jrobocom_samples.bank_jumper.JumpBank, com.github.thehilikus.jrobocom_samples.bank_jumper.JumpBank, com.github.thehilikus.jrobocom_samples.bank_jumper.JumpBank 
-aa
+
+### Optional Properties
+#### Author
+The creator of the robot, you
+#### Team
+The name of the team of robots. Be creative
+
+### Example
+This is what a configuration file would look like if my Bank was called _JumpBank_ and it was repeated 3 times in the robot
+
+    Author = Alejandro Endo
+    Team = Bank Jumper
+    Banks = com.github.thehilikus.jrobocom_samples.bank_jumper.JumpBank, com.github.thehilikus.jrobocom_samples.bank_jumper.JumpBank, com.github.thehilikus.jrobocom_samples.bank_jumper.JumpBank 
