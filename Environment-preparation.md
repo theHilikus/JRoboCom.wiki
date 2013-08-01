@@ -1,9 +1,9 @@
 Since JRobocom is a programming game, you will need first of all a way to compile Java code, your robot's program. The most common way is to use an IDE such as [eclipse](http://www.eclipse.org/), [netbeans](https://netbeans.org/), etc. How to setup a suitable environment is out of the scope of this guide so I will just assume that it's been done, but a guide [like this](http://www3.ntu.edu.sg/home/ehchua/programming/howto/NetBeans_HowTo.html) might be a good start.
 
 ## 1. Create a new Java project for your robot
-The robot's code structure is explained in detailed here.  
-As a quick intro, the robot needs at least one class and one `player.property` configuration file. 
+The robot's code structure is explained in detail in the [[Robot Structure]] page.  
 
+As a quick intro, the robot needs at least one class and one `player.property` configuration file. 
 The configuration file should be in the root of your jar. If using maven, this can be accomplished by putting it in `src/main/resources`. The rest of the classes should go in `src/main/java/<some>/<java><package>`, as in any other java project
 
 ## 2. Add the game jars as dependencies of your robot project
