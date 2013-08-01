@@ -1,5 +1,5 @@
-# What is JRobocom?
-JRobocom is a programming game where the goal is to conquer the robot world by destroying all enemy robots while multiplying your own population. Each player writes beforehand the Java program that their team of robots is going to be executing once the battle begins. The fight between robots is done by transferring your code to other enemy robots so as to disable them, control them to do actions beneficial to you (infect their friends, for example) or just make them destroy themselves.
+# What is JRoboCom?
+JRoboCom is a programming game where the goal is to conquer the robot world by destroying all enemy robots while multiplying your own population. Each player writes beforehand the Java program that their team of robots is going to be executing once the battle begins. The fight between robots is done by transferring your code to other enemy robots so as to disable them, control them to do actions beneficial to you (infect their friends, for example) or just make them destroy themselves.
 
 The interesting aspect of the game is that once the battle starts, the player has no control of its robots. In other words, the code uploaded to the robot has to predict and anticipate all the desired strategies and possible scenarios the robots might encounter
 
