@@ -4,7 +4,7 @@ Since JRobocom is a programming game, you will need first of all a way to compil
 The robot's code structure is explained in detailed here.  
 As a quick intro, the robot needs at least one class and one `player.property` configuration file. 
 
-The configuration file should be in the root of your jar. If using maven, this can be accomplished by putting it in `src/main/resources`. The rest of the classes should go in `src/main/java/<some>/<java><package>`, as usual
+The configuration file should be in the root of your jar. If using maven, this can be accomplished by putting it in `src/main/resources`. The rest of the classes should go in `src/main/java/<some>/<java><package>`, as in any other java project
 
 ## 2. Add the game jars as dependencies of your robot project
  The particular instructions depend on your IDE, but in general, there are two ways:
@@ -27,3 +27,6 @@ This will download the latest version of the game
 Download these two jars  
 [GUI](http://search.maven.org/remotecontent?filepath=com/github/thehilikus/jrobocom/jrobocom-simple-gui/1.0.0-beta-01/jrobocom-simple-gui-1.0.0-beta-01.jar), [core](http://search.maven.org/remotecontent?filepath=com/github/thehilikus/jrobocom/jrobocom-core/1.0.0-beta-01/jrobocom-core-1.0.0-beta-01.jar)  
 and add them as external jars to your robot project's build path
+
+## 3. Start developing your robot's banks
+You are ready to start creating banks for your robot
