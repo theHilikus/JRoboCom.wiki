@@ -7,7 +7,7 @@ A bank is the smallest addressable unit by the player, that means you cannot ref
 There are a couple of requirements for a bank to be valid
 
 1.  **Inherit from `com.github.thehilikus.jrobocom.player.Bank`**  
-The player bank classes needs to extend _com.github.thehilikus.jrobocom.player.Bank_. This will identify it as a Bank and not another helper class in the robot. `Bank` contains the method `run()` as an abstract method so as mentioned before, `run()` needs to be implemented with the commands the robot will execute
+The player bank classes need to extend _com.github.thehilikus.jrobocom.player.Bank_. This will identify it as a Bank and not another helper class in the robot. `Bank` contains the method `run()` as an abstract method so as mentioned before, `run()` needs to be implemented with the commands the robot will execute
 
 2. **_int_ in constructor**
 The player bank needs to receive an `int` argument in its constructor and pass it to the constructor of the parent. This is where the framework injects the team id of the player into the robot.
