@@ -4,26 +4,15 @@ The code that runs in the robot needs two parts to work: 1 or more banks and a c
 Banks are Plain Old Java Objects that contain a `run()` method that is to be executed when the bank becomes active. The body of the `run()` method is the player's center of command. This is where strategies are executed and commands are given to the robot's CPU.  
 A bank is the smallest addressable unit by the player, that means you cannot reference or transfer instructions inside a bank, only complete banks
 
-There are a couple of requirements for a bank to be valid
-
-1.  **Inherit from `com.github.thehilikus.jrobocom.player.Bank`**  
+A bank has a single requirement:
+**Inherit from `com.github.thehilikus.jrobocom.player.Bank`**  
 The player bank classes need to extend _com.github.thehilikus.jrobocom.player.Bank_. This will identify it as a Bank and not another helper class in the robot. `Bank` contains the method `run()` as an abstract method so as mentioned before, `run()` needs to be implemented with the commands the robot will execute
-
-2. **_int_ in constructor**
-The player bank needs to receive an `int` argument in its constructor and pass it to the constructor of the parent. This is where the framework injects the team id of the player into the robot.
-Here is an example of what the constructor should look like for a fake _CrazyBank_
-
-        public CrazyBank(int pTeamId) {
-            super(pTeamId);
-        }
-
-Keep in mind that the bigger the bank, the longer it will take to transfer
 
 ### Example
 For a sample Bank check [this Java class](https://github.com/theHilikus/JRoboCom/blob/master/jrobocom-samples/simple/bank-jumper/src/main/java/com/github/thehilikus/jrobocom_samples/bank_jumper/JumpBank.java)
 
 ## Configuration file
-The configuration file is a Java property file named `player.properties` that should be in the root of your robot's jar or in the root of your _bin_ folder if running unpackaged. If using maven, putting it under `src/main/resources/` is the simplest.  
+The configuration file is a Java property file named `player.properties` that should be in the root of your robot's jar or in the root of your _bin_ folder (or _target/classes_) if running unpackaged. If using maven, putting it under `src/main/resources/` is the simplest.  
 The file contains three properties; one mandatory and two optional
 ### Mandatory Property
 #### Banks
