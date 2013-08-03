@@ -8,3 +8,5 @@ The game provides a simple interface to control the actions that each robot exec
 
 Note that there is no action to kill another robot since robots can only control other robots by uploading banks to them. The simplest way to kill an enemy in JRobocom is to have a bank with a `die` command that a robot will transfer to its enemy and the enemy will then execute
 
+### Ready to start?
+Follow the [[Environment Preparation]] to configure the game dependencies
