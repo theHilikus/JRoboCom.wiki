@@ -2,5 +2,12 @@ The interfaces are the command centre of the robot. It is how you give instructi
 
 ## [control](https://github.com/theHilikus/JRoboCom/blob/master/jrobocom-core/src/main/java/com/github/thehilikus/jrobocom/robot/api/RobotAction.java)
 _control_ is used to give active commands to the robot, such as move or turn
+### Example
+
+    @Override
+    public void run() {
+        control.move();
+        control.turn(true);
+    }
 ## info
 ## world 
