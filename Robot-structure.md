@@ -1,7 +1,8 @@
 The code that runs in the robot needs two parts to work: 1 or more banks and a configuration file
 
 ## Banks
-Banks are Plain Old Java Objects that contain a `run()` method that is to be executed when the bank becomes active. The body of the `run()` method is the player's center of command. This is where strategies are executed and commands are given to the robot's CPU.  
+Banks are Plain Old Java Objects that contain a `run()` method that is to be executed when the bank becomes active. The body of the `run()` method is the player's center of command. This is where strategies are executed and commands are given to the robot's CPU.
+
 A bank is the smallest addressable unit by the player, that means you cannot reference or transfer instructions inside a bank, only complete banks. Only one bank can run at a time, but other banks will be loaded in memory to allow to change operation mode by changing the running bank or to be able to attack enemy robots by transferring banks that contain malicious code
 
 A bank has a single requirement:
