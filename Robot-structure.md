@@ -35,3 +35,8 @@ This is what a configuration file would look like if my Bank was called _JumpBan
     Author = Alejandro Endo
     Team = Bank Jumper
     Banks = com.github.thehilikus.jrobocom_samples.bank_jumper.JumpBank, com.github.thehilikus.jrobocom_samples.bank_jumper.JumpBank, com.github.thehilikus.jrobocom_samples.bank_jumper.JumpBank 
+
+
+***
+
+To see what actions are available as part of the game check the [[Robot Interfaces]]
