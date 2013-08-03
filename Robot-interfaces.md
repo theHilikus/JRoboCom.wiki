@@ -9,5 +9,25 @@ _control_ is used to give active commands to the robot, such as move or turn
         control.move();
         control.turn(true);
     }
-## info
-## world 
+## info ([remote](https://github.com/theHilikus/JRoboCom/blob/master/jrobocom-core/src/main/java/com/github/thehilikus/jrobocom/robot/api/RobotStatus.java) & [local](https://github.com/theHilikus/JRoboCom/blob/master/jrobocom-core/src/main/java/com/github/thehilikus/jrobocom/robot/api/RobotStatusLocal.java))
+_info_ allows the player to find information about the running robot and its neighbour. It also contains the command to disable and enable the neighbouring robot 
+### Example
+
+    @Override
+    public void run() {
+        if (info.isRemoteEnabled()) {
+            info.setRemoteActiveState(0); //disable neighbour
+        }
+    }
+## [world](https://github.com/theHilikus/JRoboCom/blob/master/jrobocom-core/src/main/java/com/github/thehilikus/jrobocom/WorldInfo.java)
+Provides information about the board and the state of the game
+
+###Example
+    @Override
+    public void run() {
+        if (world.getWorldAge() > 50) {
+            control.move();
+        } else {
+            ScanResult result = control.scan();
+        }
+    }
