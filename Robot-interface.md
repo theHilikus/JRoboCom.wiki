@@ -1,0 +1,1 @@
+The interface to the robot is the command center of the robot. It is how you give instructions to the robot
