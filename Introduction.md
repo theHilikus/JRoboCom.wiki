@@ -6,7 +6,9 @@ The interesting aspect of the game is that once the battle starts, the player ha
 # How does it work?
 The game provides a simple interface to control the actions that each robot executes; but because the code is written by you, the strategy to win can be totally unique. Some of the key actions that a robot can use in its strategy are creating another robot, transferring its banks to its neighbour (friend or foe), moving forward, scanning the fields in front to detect another robot, getting remote information about its neighbour's state or, ultimately, dying. Each action has a complexity associated with it which will determine how many cycles the robot needs to execute the command.
 
-Note that there is no action to kill another robot since robots can only control other robots by uploading banks to them. The simplest way to kill an enemy in JRobocom is to have a bank with a `die` command that a robot will transfer to its enemy and the enemy will then execute
+Note that there is no action to kill another robot since robots can only control other robots by uploading banks to them. The simplest way to kill an enemy in JRobocom is to have a bank with a `die` command that a robot will transfer to its enemy and the enemy will then execute.
+
+For more details, check the [[Concepts]] page
 
 ### Ready to start?
 Follow the [[Environment Preparation]] to configure the game dependencies
