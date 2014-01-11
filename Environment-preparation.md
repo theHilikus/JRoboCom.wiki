@@ -25,7 +25,7 @@ If you are using maven to manage your dependencies, just add these two dependenc
 This will download the latest version of the game
 ### 2.2 By hand
 Download these two jars  
-[GUI](http://search.maven.org/remotecontent?filepath=com/github/thehilikus/jrobocom/jrobocom-simple-gui/1.0.0-beta-01/jrobocom-simple-gui-1.0.0-beta-01.jar), [core](http://search.maven.org/remotecontent?filepath=com/github/thehilikus/jrobocom/jrobocom-core/1.0.0-beta-01/jrobocom-core-1.0.0-beta-01.jar)  
+[GUI](http://search.maven.org/remotecontent?filepath=com/github/thehilikus/jrobocom/jrobocom-simple-gui/1.0.0-beta-02/jrobocom-simple-gui-1.0.0-beta-02.jar), [core](http://search.maven.org/remotecontent?filepath=com/github/thehilikus/jrobocom/jrobocom-core/1.0.0-beta-02/jrobocom-core-1.0.0-beta-02.jar)  
 and add them as external jars to your robot project's build path
 
 ## 3. Start developing your robot's banks
