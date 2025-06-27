@@ -29,4 +29,4 @@ Download these two jars
 and add them as external jars to your robot project's build path
 
 ## 3. Start developing your robot's banks
-You are ready to start creating banks for your robot. Learn about a [Robot's structure](Robot structure)
+You are ready to start creating banks for your robot. Learn about a [Robot's structure](Robot-structure)
