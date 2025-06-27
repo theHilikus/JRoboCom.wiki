@@ -22,7 +22,8 @@ _info_ allows the player to find information about the running robot and its nei
 ## [world](https://github.com/theHilikus/JRoboCom/blob/master/jrobocom-core/src/main/java/com/github/thehilikus/jrobocom/WorldInfo.java)
 Provides information about the board and the state of the game
 
-###Example
+### Example
+    
     @Override
     public void run() {
         if (world.getWorldAge() > 50) {
